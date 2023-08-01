@@ -2,7 +2,7 @@
 
 ###  🔫🔫💣💣 ¿Quiénes somos? 💣💣🔫🔫
 
-<img src="https://github.com/suaracost/Just-Risk-It/assets/101528810/26a2a3fc-6270-49fc-99d7-1d62c358efa6" alt="Imagen" style="width: 50px;">
+![imagen_2023-08-01_171442220](https://github.com/suaracost/Just-Risk-It/assets/101528810/96e528f1-069e-41a1-bdeb-b34121b9c7e3)
 
 ---
 
