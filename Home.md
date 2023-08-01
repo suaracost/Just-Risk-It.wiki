@@ -5,7 +5,7 @@
 images/Quienes_sommos1.jpeg
 
 ---
-![](images/k.jpeg)
+[](images/k.jpeg)
 
 Nombre: Nicolás Quintana
 
