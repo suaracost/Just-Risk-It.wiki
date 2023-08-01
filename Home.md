@@ -1,6 +1,12 @@
-Bienvenido a Just-Risk-It wiki!
+Bienvenido a Just-Risk-It 🔫 wiki!
 
-👽👽🐱‍👤🐱‍👤Quienes sommos 🐱‍👤🐱‍👤👽👽
+###  🔫🔫💣💣 Quienes somos?? 💣💣🔫🔫
 
 
-Nicolas Quintana 
+Nombre: Nicolás Quintana
+
+Perfil: Ingeniero de Sistemas|Pontificia Universidad Javeriana
+
+Nombre: Alejandro Suarez
+
+Perfil:Ingeniero de Sistemas|Pontificia Universidad Javeriana
