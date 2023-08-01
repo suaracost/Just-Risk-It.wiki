@@ -14,4 +14,4 @@ Perfil: Ingeniero de Sistemas | Pontificia Universidad Javeriana
 
 Nombre: Alejandro Suarez
 
-Perfil:Ingeniero de Sistemas | Pontificia Universidad Javeriana
+Perfil: Ingeniero de Sistemas | Pontificia Universidad Javeriana
