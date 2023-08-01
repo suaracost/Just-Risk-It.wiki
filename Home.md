@@ -2,7 +2,7 @@
 
 ###  🔫🔫💣💣 ¿Quiénes somos? 💣💣🔫🔫
 
-[image]()
+[image](images/WhatsApp Image 2023-08-01 at 3.12.09 PM.jpeg)
 
 ---
 
