@@ -2,8 +2,6 @@
 
 ###  🔫🔫💣💣 ¿Quiénes somos? 💣💣🔫🔫
 
----
-
 Nombre: Nicolás Quintana
 
 Perfil: Ingeniero de Sistemas | Pontificia Universidad Javeriana
