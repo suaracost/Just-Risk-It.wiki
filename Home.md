@@ -2,8 +2,7 @@
 
 ###  🔫🔫💣💣 ¿Quiénes somos? 💣💣🔫🔫
 
-[Just-Risk-It](https://github.com/suaracost/Just-Risk-It/tree/main)/[images](https://github.com/suaracost/Just-Risk-It/tree/main/images)
-/WhatsApp Image 2023-08-01 at 3.13.35 PM.jpeg
+images/Quienes_sommos1.jpeg
 
 ---
 
