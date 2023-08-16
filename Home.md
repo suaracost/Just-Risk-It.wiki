@@ -3,7 +3,6 @@
 ###  🔫💣 ¿Quiénes somos? 💣🔫
 
 
-
 ---
 
 Nombre: Nicolás Quintana
