@@ -5,7 +5,7 @@
 
 ---
 
-Nombre: Nicolás Quintana
+### Nicolás Quintana Cuartas
 
 Perfil: Ingeniero de Sistemas | Pontificia Universidad Javeriana
 
@@ -13,8 +13,8 @@ Descripción:
 
 ---
 
-Nombre: Alejandro Suarez
+### Alejandro Suarez Acosta 🐉
 
 Perfil: Ingeniero de Sistemas | Pontificia Universidad Javeriana
 
-Descripción: 
+Descripción: Caraqueño en Bogotá, le gusta el futbol ⚽, los videojuegos 🎮 y las peliculas 🎬
