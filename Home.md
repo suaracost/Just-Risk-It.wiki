@@ -1,6 +1,6 @@
  # Bienvenido a Just-Risk-It wiki!
 
-###  🔫💣 ¿Quiénes somos? 💣🔫
+###  🪪🍻 ¿Quiénes somos? 🍻🪪
 
 
 ---
@@ -9,7 +9,7 @@
 
 Perfil: Ingeniero de Sistemas | Pontificia Universidad Javeriana
 
-Descripción: Le gusta el volleyball 🏐 , los juegos de mesa 🏓 y las series 🎞️
+Descripción: Le gusta el volleyball 🏐 , los juegos de mesa 🃏 y las series 🎞️
 
 ---
 
