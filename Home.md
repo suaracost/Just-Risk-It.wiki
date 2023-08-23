@@ -5,11 +5,11 @@
 
 ---
 
-### Nicolás Quintana Cuartas
+### Nicolás Quintana Cuartas 🚻
 
 Perfil: Ingeniero de Sistemas | Pontificia Universidad Javeriana
 
-Descripción: 
+Descripción: Le gusta el volleyball 🏐 , los juegos de mesa 🏓 y las series 🎞️
 
 ---
 
