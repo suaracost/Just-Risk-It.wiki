@@ -1,9 +1,4 @@
- # Bienvenido a Just-Risk-It wiki!
-
-###  🪪🍻 ¿Quiénes somos? 🍻🪪
-
-
----
+#  🪪🍻 ¿Quiénes somos? 🍻🪪
 
 ### Nicolás Quintana Cuartas 🚻
 
