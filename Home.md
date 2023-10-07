@@ -13,8 +13,6 @@ Perfil: Ingeniero de Sistemas | Pontificia Universidad Javeriana
 
 Descripción: Le gusta el volleyball 🏐 , los juegos de mesa 🃏 y las series 🎞️
 
----
-
 ### Alejandro Suarez Acosta 🐉
 
 [suaracost 🤖](github.com/suaracost)
